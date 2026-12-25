@@ -1,0 +1,13 @@
+{
+  "repo": "HPDH1iOS",
+  "revision": "f39eb45e1139103e479a663d7a2bf32ee772fe10",
+  "title": "Harry Potter and the Deathly Hallows: Part 1",
+  "disc": "1",
+  "media": "17BE1865",
+  "files": [
+    {
+      "path": "default.xex",
+      "sha256": "6501874dbfafa238048eb1aaebe1c17d9c5a11f6c9e98fff0f714e64b335471e"
+    }
+  ]
+}
